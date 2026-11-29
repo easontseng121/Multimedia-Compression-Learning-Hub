@@ -1,1 +1,185 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 2 章｜章節名稱待填｜多媒體學習站</title><link rel="stylesheet" href="style.css"></head><body><header><p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p><h1>第 2 章｜章節名稱待填</h1><nav><a href="index.html">首頁</a><a href="requirements.html">作業要求</a><a href="github-guide.html">GitHub 教學</a><a href="resources.html">資源庫</a><a href="contributions.html">分工紀錄</a></nav></header><main><section class="notice">這是填寫提示，請以自己的內容取代，並刪除未使用的提示。每頁需各自完成所有要求。</section><section><h2>章節主題與負責人</h2><p>章節名稱：待填｜姓名：待填｜學號：待填</p><h2>核心概念</h2><p>待填：用自己的話說明技術原理、重要概念及適用情境。</p><h2>自製概念圖</h2><p>待填：插入自製圖與圖說，註明使用的素材來源。例：&lt;img src="images/diagram.png" alt="圖的文字說明"&gt;</p><h2>比較或結構化摘要</h2><table><tr><th>比較項目</th><th>方法 A</th><th>方法 B</th></tr><tr><td>待填</td><td>待填</td><td>待填</td></tr></table><p>表格資料來源：待填。</p><h2>實際應用</h2><ol><li>案例一：待填；來源與支持的主張：待填。</li><li>案例二：待填；來源與支持的主張：待填。</li></ol></section><section><h2>延伸閱讀：至少五項附註資源</h2><p>每項須附完整標題、作者／組織、類型、年份（如有）、有效 DOI／網址、支持概念和閱讀理由。至少一項須為權威技術資料。</p><ol><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li><li>待填：標題｜作者／組織｜類型與年份｜DOI／網址｜支持概念｜閱讀理由</li></ol></section><section><h2>與其他章節的關係</h2><ul><li><a href="section-1.html">第 1 章</a>：待填兩者之間的具體概念關係。</li><li><a href="section-3.html">第 3 章</a>：待填兩者之間的具體概念關係。</li></ul><h2>學習反思</h2><p>待填：約 100–150 字；包含主要心得、一項限制或常見誤解、以及一項已查證的主張及其來源。</p><h2>AI and Source Use</h2><p>待填：使用的 AI 工具與用途；若未使用也請註明，並說明如何查證資料。</p></section></main><footer>期末專題學習網站範本 · 請以各組內容取代所有提示文字</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Section 2 | Image Compression Technologies | Multimedia Learning Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p>INTRODUCTION TO MULTIMEDIA COMMUNICATIONS</p>
+    <h1>Section 2 | Image Compression Technologies</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="requirements.html">Requirements</a>
+      <a href="github-guide.html">GitHub Guide</a>
+      <a href="resources.html">Resource Library</a>
+      <a href="contributions.html">Contributions</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Section Topic &amp; Owner</h2>
+      <p>Section Title: Image Compression Technologies | Name: 林幼樺 | Student ID: 1140319</p>
+
+      <h2>Core Concepts</h2>
+      <p>
+        Still images contain high <strong>spatial redundancy</strong> because neighboring pixels typically share very similar brightness and color values. Modern image codecs exploit this property by combining color-space conversion, frequency transforms or spatial prediction, and entropy coding to drastically reduce file size.
+      </p>
+      <p>
+        <strong>JPEG (ITU-T T.81)</strong> is the classic lossy benchmark for continuous-tone photographs. It converts RGB pixels into luminance (Y) and chrominance (Cb, Cr), applies chroma subsampling where human vision is less sensitive, splits the image into 8×8 blocks, and executes the <strong>2D Discrete Cosine Transform (DCT)</strong>. High-frequency coefficients are then coarsely divided during <strong>quantization</strong>—the primary lossy step—followed by zig-zag scanning, RLE, and Huffman coding.
+      </p>
+      <p>
+        When sharp edges or transparent backgrounds are required, <strong>PNG</strong> provides lossless compression by applying predictive row filters (predicting each pixel from left and upper neighbors) before DEFLATE compression, alongside full alpha transparency. Newer web formats borrow intra-frame prediction tools from video codecs: <strong>WebP</strong> (derived from VP8) supports both lossy and lossless modes with transparency, while <strong>AVIF</strong> (based on AV1 intra-frame coding) delivers higher compression efficiency, 10/12-bit HDR color depth, and noticeably fewer blocking artifacts at low bitrates.
+      </p>
+
+      <h2>Student-Created Concept Diagram</h2>
+      <figure style="margin: 16px 0; text-align: center; background: #fff; border: 1px solid #d1d5db; border-radius: 8px; padding: 14px; overflow-x: auto;">
+        <svg viewBox="0 0 840 185" width="100%" style="max-width: 840px; height: auto;" role="img" aria-label="Baseline JPEG Image Compression Pipeline">
+          <defs>
+            <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+            </marker>
+          </defs>
+          <text x="420" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Baseline JPEG Encoding Pipeline (ITU-T T.81)</text>
+
+          <rect x="10" y="50" width="115" height="65" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+          <text x="67" y="73" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#0369a1">RGB → YCbCr</text>
+          <text x="67" y="90" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0369a1">&amp; Chroma</text>
+          <text x="67" y="104" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0369a1">Subsampling</text>
+
+          <rect x="150" y="50" width="105" height="65" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+          <text x="202" y="77" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#1e40af">8×8 Block</text>
+          <text x="202" y="94" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1e40af">Partitioning</text>
+
+          <rect x="280" y="50" width="110" height="65" rx="6" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/>
+          <text x="335" y="77" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#3730a3">2D Forward</text>
+          <text x="335" y="94" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#3730a3">DCT Transform</text>
+
+          <rect x="415" y="50" width="120" height="65" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+          <text x="475" y="73" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#991b1b">Quantization</text>
+          <text x="475" y="90" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#991b1b">(Main Lossy</text>
+          <text x="475" y="104" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#991b1b">Information Drop)</text>
+
+          <rect x="560" y="50" width="125" height="65" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+          <text x="622" y="73" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#166534">Zig-Zag Scan</text>
+          <text x="622" y="90" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#166534">+ RLE &amp; Huffman</text>
+          <text x="622" y="104" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#166534">Entropy Coding</text>
+
+          <rect x="710" y="50" width="115" height="65" rx="6" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/>
+          <text x="767" y="77" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#854d0e">.JPG File</text>
+          <text x="767" y="94" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#854d0e">Bitstream</text>
+
+          <line x1="125" y1="82" x2="148" y2="82" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow2)"/>
+          <line x1="255" y1="82" x2="278" y2="82" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow2)"/>
+          <line x1="390" y1="82" x2="413" y2="82" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow2)"/>
+          <line x1="535" y1="82" x2="558" y2="82" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow2)"/>
+          <line x1="685" y1="82" x2="708" y2="82" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow2)"/>
+
+          <text x="420" y="150" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">Quantization zeros out high-frequency details → Zig-Zag groups trailing zeros → RLE &amp; Huffman compress them tightly.</text>
+        </svg>
+        <figcaption style="font-size: 0.9rem; color: #4b5563; margin-top: 8px; text-align: left;">
+          Figure 2: Student-created diagram of the baseline JPEG compression pipeline. Adapted from Wallace (1991) and ITU-T Recommendation T.81.
+        </figcaption>
+      </figure>
+
+      <h2>Comparison or Structured Summary</h2>
+      <table>
+        <tr>
+          <th>Format</th>
+          <th>Compression Type</th>
+          <th>Core Mechanism</th>
+          <th>Transparency &amp; Color Depth</th>
+          <th>Best Suited For</th>
+        </tr>
+        <tr>
+          <td><strong>JPEG</strong></td>
+          <td>Lossy</td>
+          <td>YCbCr subsampling, 8×8 2D DCT, quantization, Huffman coding</td>
+          <td>No alpha; 8-bit standard</td>
+          <td>General photography, universal legacy compatibility</td>
+        </tr>
+        <tr>
+          <td><strong>PNG</strong></td>
+          <td>Lossless</td>
+          <td>Predictive row filtering + DEFLATE (LZ77 + Huffman)</td>
+          <td>Full alpha; up to 16-bit per channel</td>
+          <td>Logos, UI icons, screenshots, sharp text diagrams</td>
+        </tr>
+        <tr>
+          <td><strong>WebP</strong></td>
+          <td>Lossy &amp; Lossless</td>
+          <td>VP8 intra-frame block prediction (lossy) or spatial transforms (lossless)</td>
+          <td>Full alpha (both modes); 8-bit</td>
+          <td>Fast web delivery replacing traditional JPEG and PNG</td>
+        </tr>
+        <tr>
+          <td><strong>AVIF</strong></td>
+          <td>Lossy &amp; Lossless</td>
+          <td>AV1 intra-frame prediction, flexible block sizes, modern entropy coding</td>
+          <td>Full alpha; 8/10/12-bit &amp; HDR</td>
+          <td>High-efficiency web imagery, HDR photography</td>
+        </tr>
+      </table>
+      <p>Table sources: Synthesized from ITU-T T.81, W3C PNG Specification, Google WebP documentation, and AOMedia AVIF Specification.</p>
+
+      <h2>Real-World Applications</h2>
+      <ol>
+        <li>
+          <strong>Case 1: Web &amp; E-Commerce Image Optimization (WebP / AVIF)</strong>; Source &amp; Supported Claim: According to <a href="https://developers.google.com/speed/webp" target="_blank" rel="noopener">Google's WebP documentation</a>, converting web assets to WebP yields lossless images that are 26% smaller than PNGs and lossy images that are 25%–34% smaller than comparable JPEGs at equivalent SSIM quality, while <a href="https://aomediacodec.github.io/av1-avif/" target="_blank" rel="noopener">AOMedia AVIF</a> further reduces bandwidth and adds HDR support for modern browsers.
+        </li>
+        <li>
+          <strong>Case 2: Digital Photography vs. Software UI Assets (JPEG / PNG)</strong>; Source &amp; Supported Claim: Based on <a href="https://www.itu.int/rec/T-REC-T.81" target="_blank" rel="noopener">ITU-T T.81</a> and the <a href="https://www.w3.org/TR/png/" target="_blank" rel="noopener">W3C PNG Specification</a>, consumer cameras and news photography still rely on JPEG for universal hardware decoding and smooth tonal gradients, whereas UI icons and technical diagrams use PNG to avoid ringing artifacts around sharp edges.
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Further Reading: At Least Five Annotated Resources</h2>
+      <ol>
+        <li>
+          <strong>The JPEG Still Picture Compression Standard</strong> (Authoritative Primary Paper) | Gregory K. Wallace (Communications of the ACM) | Journal paper, 1991 | <a href="https://doi.org/10.1145/103085.103089" target="_blank" rel="noopener">https://doi.org/10.1145/103085.103089</a> | Concept Supported: 8×8 DCT transform coding, quantization tables, and JPEG baseline architecture | Why Read: Authored by the JPEG committee chair, it remains the clearest explanation of why DCT and quantization work so effectively on natural photographs.
+        </li>
+        <li>
+          <strong>ITU-T Recommendation T.81: Digital Compression and Coding of Continuous-Tone Still Images</strong> | International Telecommunication Union (ITU-T) | International Technical Standard, 1992 | <a href="https://www.itu.int/rec/T-REC-T.81" target="_blank" rel="noopener">https://www.itu.int/rec/T-REC-T.81</a> | Concept Supported: Normative specification of baseline, progressive, and lossless JPEG modes | Why Read: Provides the official standard reference for verifying exact DCT equations, quantization procedures, and bitstream syntax.
+        </li>
+        <li>
+          <strong>Portable Network Graphics (PNG) Specification</strong> | World Wide Web Consortium (W3C) | W3C Technical Recommendation | <a href="https://www.w3.org/TR/png/" target="_blank" rel="noopener">https://www.w3.org/TR/png/</a> | Concept Supported: Lossless predictive row filtering (Sub, Up, Average, Paeth) and DEFLATE chunk structure | Why Read: Explains how PNG removes 2D spatial redundancy before running DEFLATE, clarifying why it outperforms JPEG on flat graphics and UI screenshots.
+        </li>
+        <li>
+          <strong>WebP: An Image Format for the Web</strong> | Google Developers | Official developer documentation &amp; compression study | <a href="https://developers.google.com/speed/webp" target="_blank" rel="noopener">https://developers.google.com/speed/webp</a> | Concept Supported: Predictive block coding in modern web image formats and empirical file-size savings | Why Read: Supplies concrete benchmark metrics and visual comparisons showing why WebP has become a mainstream replacement for JPEG and PNG online.
+        </li>
+        <li>
+          <strong>AV1 Image File Format (AVIF) Specification</strong> | Alliance for Open Media (AOMedia) | Open Technical Specification | <a href="https://aomediacodec.github.io/av1-avif/" target="_blank" rel="noopener">https://aomediacodec.github.io/av1-avif/</a> | Concept Supported: Next-generation intra-frame image coding, HDR bit depth, and HEIF container packaging | Why Read: Shows how modern still-image compression directly leverages royalty-free video codec advances (AV1) to preserve visual fidelity at low bitrates.
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Connections to Other Sections</h2>
+      <ul>
+        <li>
+          <a href="section-1.html">Section 1 (Compression Fundamentals)</a>: JPEG and PNG directly apply the theoretical foundations from Section 1—JPEG combines lossy quantization with Huffman coding, while PNG pairs spatial predictive filtering with the lossless DEFLATE algorithm.
+        </li>
+        <li>
+          <a href="section-5.html">Section 5 (Comparison of Compression Technologies)</a>: The technical principles and format features analyzed here provide the groundwork for Section 5's broader evaluation of file size, visual quality trade-offs, computational overhead, and practical format selection.
+        </li>
+      </ul>
+
+      <h2>Learning Reflection</h2>
+      <p>
+        Comparing JPEG, PNG, WebP, and AVIF showed that no single format wins every scenario; format choice depends on image content (photographs versus sharp graphics), transparency requirements, and encoding budget. I initially assumed JPEG's DCT step itself caused image degradation, but reading Wallace (1991) clarified that DCT is mathematically reversible—the irreversible quality loss actually occurs during quantization (and chroma subsampling). A key limitation of newer formats like AVIF is slower encoding speed compared to JPEG, which constrains real-time capture on low-power devices. Verified claim: According to Google's official WebP documentation, WebP lossless images are 26% smaller than PNGs, and WebP lossy images are 25%–34% smaller than comparable JPEGs at an equivalent SSIM quality index.
+      </p>
+
+      <h2>AI and Source Use</h2>
+      <p>
+        Generative AI (Gemini) was used to help structure the HTML according to the project template, draft the inline SVG JPEG workflow diagram, and refine English phrasing. All format specifications, compression benchmarks, and references (Wallace 1991, ITU-T T.81, W3C PNG, Google WebP, and AOMedia AVIF) were verified against their official publications.
+      </p>
+    </section>
+  </main>
+
+  <footer>Topic #1 Multimedia Compression Learning Hub · Introduction to Multimedia Communications</footer>
+</body>
+</html>
